@@ -106,7 +106,7 @@ Results: `artifacts/browser_20/browser_20_results.json`, `artifacts/browser_20_v
 |---------|-----|
 | Production API | https://assessiq-kkw2.onrender.com |
 | Streamlit Demo | https://assessiq-ai.streamlit.app |
-| Repository | https://github.com/CoderAnush/AssessIQ- |
+| Repository | https://github.com/anushramesh/AssessIQ- |
 
 ---
 

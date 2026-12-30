@@ -138,7 +138,7 @@ python scripts/validate_pipeline.py
 1. Push code to GitHub
 2. Go to https://streamlit.io/cloud
 3. Create new app:
-   - **Repository:** `CoderAnush/AssessIQ-`
+   - **Repository:** `anushramesh/AssessIQ-`
    - **Main file path:** `frontend/streamlit_app.py`
 4. Set **Advanced Settings > Secrets**:
    ```toml
